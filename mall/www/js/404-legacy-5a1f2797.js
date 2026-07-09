@@ -1,0 +1,1 @@
+System.register(["./index-legacy-ae922bc6.js"],(function(e,t){"use strict";var r,n,u;return{setters:[e=>{r=e._,n=e.c,u=e.o}],execute:function(){e("default",r({},[["render",function(e,t){return u(),n("div",null," 404 ")}],["__file","E:/tk商城/源码/后端/手机商家H5/src/views/404.vue"]]))}}}));

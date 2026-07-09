@@ -1,0 +1,1 @@
+import{_ as o,ay as t,z as r,o as c}from"./index-32c84c2b.js";const n={};function s(_,a){const e=t("router-view");return c(),r(e)}const f=o(n,[["render",s],["__file","E:/tk\u5546\u57CE/\u6E90\u7801/\u540E\u7AEF/\u624B\u673A\u5546\u5BB6H5/src/views/Layout.vue"]]);export{f as default};

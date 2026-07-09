@@ -1,0 +1,1 @@
+import{_ as e,c,o as r}from"./index-32c84c2b.js";const t={};function _(n,o){return r(),c("div",null," 404 ")}const a=e(t,[["render",_],["__file","E:/tk\u5546\u57CE/\u6E90\u7801/\u540E\u7AEF/\u624B\u673A\u5546\u5BB6H5/src/views/404.vue"]]);export{a as default};

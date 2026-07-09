@@ -1,0 +1,1 @@
+System.register(["./index-legacy-ae922bc6.js"],(function(e,r){"use strict";var t,s;return{setters:[e=>{t=e.Z,s=e.$}],execute:function(){e("_",(()=>t({url:"/wap/seller/orders!list-returns.action",method:s.POST}))),e("d",(e=>t({url:"/wap/seller/orders!details-returns.action",method:s.POST,data:e}))),e("o",(e=>t({url:"/wap/api/order!listGoods.action",method:s.POST,params:e})))}}}));

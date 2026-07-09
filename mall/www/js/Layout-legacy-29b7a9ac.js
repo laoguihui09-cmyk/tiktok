@@ -1,0 +1,1 @@
+System.register(["./index-legacy-a5c1037c.js"],(function(e,t){"use strict";var r,n,u,c;return{setters:[e=>{r=e._,n=e.ay,u=e.z,c=e.o}],execute:function(){e("default",r({},[["render",function(e,t){const r=n("router-view");return c(),u(r)}],["__file","E:/tk商城/源码/后端/手机商家H5/src/views/Layout.vue"]]))}}}));
